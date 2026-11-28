@@ -142,7 +142,6 @@ body::before {
   inline-size: var(--item-size);
   aspect-ratio: 1;
   padding: 1px;
-  mix-blend-mode: lighten;
   animation: reveal 480ms var(--delay) cubic-bezier(.19, .79, .29, 1.12) both;
 }
 
@@ -159,12 +158,10 @@ body::before {
   object-fit: contain;
 }
 
-.image--level {
-  mix-blend-mode: normal;
-}
-
-.image--level img {
-  filter: url("assets/level-cutout.svg#remove-black");
+@media (min-width: 900px) and (min-height: 480px) {
+  .image img {
+    inline-size: 97%;
+  }
 }
 
 @keyframes background-in {
