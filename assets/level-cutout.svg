@@ -1,0 +1,13 @@
+<svg xmlns="http://www.w3.org/2000/svg">
+  <filter id="remove-black" color-interpolation-filters="sRGB">
+    <feColorMatrix in="SourceGraphic" type="matrix" result="luminance" values="
+      0 0 0 0 0
+      0 0 0 0 0
+      0 0 0 0 0
+      .08 .54 .38 0 0"/>
+    <feComponentTransfer in="luminance" result="cutout">
+      <feFuncA type="linear" slope="20" intercept="-.22"/>
+    </feComponentTransfer>
+    <feComposite in="SourceGraphic" in2="cutout" operator="in"/>
+  </filter>
+</svg>

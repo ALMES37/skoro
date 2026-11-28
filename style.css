@@ -159,6 +159,14 @@ body::before {
   object-fit: contain;
 }
 
+.image--level {
+  mix-blend-mode: normal;
+}
+
+.image--level img {
+  filter: url("assets/level-cutout.svg#remove-black");
+}
+
 @keyframes background-in {
   from { opacity: .35; }
   to { opacity: 1; }
