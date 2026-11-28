@@ -131,10 +131,8 @@ body::before {
   list-style: none;
 }
 
-.images:focus-visible {
-  outline: 1px solid var(--ink);
-  outline-offset: 8px;
-  border-radius: var(--item-size);
+.images:focus {
+  outline: none;
 }
 
 .image {
@@ -143,11 +141,8 @@ body::before {
   place-items: center;
   inline-size: var(--item-size);
   aspect-ratio: 1;
-  overflow: hidden;
-  border: 1px solid #a35969;
-  border-radius: 50%;
-  background: #010101;
-  box-shadow: 0 8px 22px #09010382;
+  padding: 1px;
+  mix-blend-mode: lighten;
   animation: reveal 480ms var(--delay) cubic-bezier(.19, .79, .29, 1.12) both;
 }
 
